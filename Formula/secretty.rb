@@ -5,23 +5,23 @@
 class Secretty < Formula
   desc "macOS + Linux PTY wrapper that redacts secrets from terminal output"
   homepage "https://github.com/Suryansh-23/secretty"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Suryansh-23/secretty/releases/download/v0.4.1/secretty_0.4.1_darwin_amd64.tar.gz"
-      sha256 "52b0c684c7d4b5aaf2704fdeaa17e637f6f8a3f8c60af28b29c6dd906d92a6a6"
+      url "https://github.com/Suryansh-23/secretty/releases/download/v0.4.2/secretty_0.4.2_darwin_amd64.tar.gz"
+      sha256 "d78aeb0d1e1839e5490f406dfb453cc44ad035ed2026cbfab9f23e63a14e66ce"
 
-      def install
+      define_method(:install) do
         bin.install "secretty"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Suryansh-23/secretty/releases/download/v0.4.1/secretty_0.4.1_darwin_arm64.tar.gz"
-      sha256 "b737122dfcdc083d09dda4861553e531d1c23983ecc9d16afb9d4eae9bd785df"
+      url "https://github.com/Suryansh-23/secretty/releases/download/v0.4.2/secretty_0.4.2_darwin_arm64.tar.gz"
+      sha256 "2418e00980d01eee62d1096608b335a546188c406453d7dde5814473fbc020bc"
 
-      def install
+      define_method(:install) do
         bin.install "secretty"
       end
     end
@@ -29,16 +29,16 @@ class Secretty < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Suryansh-23/secretty/releases/download/v0.4.1/secretty_0.4.1_linux_amd64.tar.gz"
-      sha256 "8768f38a10cd6852f52f995ffbcb58cfc98e5314b6655e4c6d4aa9f5436c0a10"
-      def install
+      url "https://github.com/Suryansh-23/secretty/releases/download/v0.4.2/secretty_0.4.2_linux_amd64.tar.gz"
+      sha256 "82e26c520e0266b2ab89d1f8c6d6e52d98c6c01111a319450c94ea2d32e5f1cd"
+      define_method(:install) do
         bin.install "secretty"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Suryansh-23/secretty/releases/download/v0.4.1/secretty_0.4.1_linux_arm64.tar.gz"
-      sha256 "9a8348474aed6c22d21cfe7c747d94949f3aba92fdcea3f450242776fe2c9aa1"
-      def install
+      url "https://github.com/Suryansh-23/secretty/releases/download/v0.4.2/secretty_0.4.2_linux_arm64.tar.gz"
+      sha256 "4f99cc5651f22cf1da35b9e4a3931a6adfe81116d24f417700b8d16846bcf929"
+      define_method(:install) do
         bin.install "secretty"
       end
     end
